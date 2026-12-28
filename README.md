@@ -52,6 +52,16 @@ measurement; for exact dimensions, start from the CAD file. It needs Python 3.9 
 /selan-skills:product-3d   or just: "make this product photo a 3D model for the website"
 ```
 
+## youtube
+
+Give it a YouTube link and Claude reads what is said, from the video's captions, in any language that has them. It also
+lists a channel's newest videos and searches YouTube. No key or sign-in; it needs Python 3.9 or later and
+[yt-dlp](https://github.com/yt-dlp/yt-dlp).
+
+```
+/selan-skills:youtube   or just: "what does this video say?"
+```
+
 ## selan-site-design
 
 How a Selan Modernise website looks: three templates of one family (Panorama, Split, Harbour) chosen by the
